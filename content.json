@@ -1,0 +1,375 @@
+{
+  "site": {
+    "title": "Udo Funke ;w;",
+    "description": "Self-playing glockenspiel?! AirPods jailbreaks?! A devboard?! Chances are, I've built it :3",
+    "ogTitle": "Udo Funke ;w;",
+    "ogDescription": "Self-playing glockenspiel?! AirPods jailbreaks?! A devboard?! Chances are, I've built it :3",
+    "noscript": "hiya! this site needs js, so either install a modern browser or go away goog. otherwise, see",
+    "author": "udo funke",
+    "ogImage": "/img/fiddlestein-hero.jpg",
+    "noscriptLinkText": "github.com/newtontriumphant",
+    "noscriptLinkHref": "https://github.com/newtontriumphant"
+  },
+  "nav": {
+    "skipLink": "skip to the cool stuff!",
+    "githubLabel": "github",
+    "menuLabel": "toggle menu",
+    "sections": [
+      {
+        "id": "work",
+        "label": "work"
+      },
+      {
+        "id": "toolbelt",
+        "label": "toolbelt"
+      },
+      {
+        "id": "events",
+        "label": "events"
+      },
+      {
+        "id": "contact",
+        "label": "contact"
+      }
+    ],
+    "brand": "zsharpminor",
+    "homeLabel": "back to top",
+    "sectionsLabel": "sections",
+    "closeMenuLabel": "close menu"
+  },
+  "profile": {
+    "handle": "zsharpminor",
+    "github": "newtontriumphant",
+    "email": "funkeudo@outlook.com",
+    "slack": "https://app.slack.com/client/E09V59WQY1E/dms"
+  },
+  "hero": {
+    "name": [
+      "udo",
+      "funke"
+    ],
+    "lines": [
+      {
+        "k": "i build",
+        "v": "robots that play instruments (sometimes well!)"
+      },
+      {
+        "k": "i run",
+        "v": "hackathons for teenagers"
+      },
+      {
+        "k": "i play",
+        "v": "the *classical* violin"
+      }
+    ],
+    "cta": "get in touch",
+    "photo": {
+      "src": "/img/fiddlestein-hero.jpg",
+      "alt": "FiddleStein, an SO-101 robot arm bowing a violin while four servos finger it",
+      "label": "FiddleStein on GitHub",
+      "project": "fiddlestein",
+      "width": 2681,
+      "height": 2157
+    }
+  },
+  "work": {
+    "heading": "two robots that play instruments (yes, i had to make two!)",
+    "moreHeading": "and some other random stuff i built",
+    "sourceLabel": "source",
+    "videoLabel": "video"
+  },
+  "violin": {
+    "heading": "but hey! i play the violin myself too!",
+    "paragraphs": [
+      "I started playing the violin at four and have been (mostly) practicing ever since! Recently, I performed the Sibelius concerto at Kunsthaus Muerz in Mürzzuschlag. Check it out here!"
+    ],
+    "link": {
+      "text": "here",
+      "href": "https://youtu.be/6XQWTkncHAE"
+    }
+  },
+  "toolbelt": {
+    "heading": "three terminal tools i needed, thus made"
+  },
+  "events": {
+    "heading": "three hackathons!",
+    "reviewsHeading": "and over 4,000 submissions reviewed!!",
+    "reviewStats": [
+      {
+        "value": "1,150+",
+        "label": "hardware reviews"
+      },
+      {
+        "value": "2,750+",
+        "label": "software reviews"
+      }
+    ],
+    "roles": [
+      {
+        "title": "Fraud reviewer",
+        "program": "Hack Club",
+        "detail": "Going through flagged users and projects, and handling the responsibility of the Ban Hammer."
+      },
+      {
+        "title": "Fulfillment bounty",
+        "program": "Hack Club",
+        "detail": "Making sure prizes actually get to the people who earned them! Harder than it seems :)"
+      },
+      {
+        "title": "Guardian of Integrity",
+        "program": "Hack Club Stardance",
+        "detail": "Doing another check on pre-reviewed submissions: everything from plagiarism to a missing readme."
+      },
+      {
+        "title": "Hardware reviewer",
+        "program": "Blueprint / Stasis / Fallout / Forge",
+        "detail": "Reviewing student projects for functionality and missing files. At my peak, this was 60+ reviews a week!"
+      }
+    ],
+    "list": [
+      {
+        "brand": "campfire",
+        "name": "Campfire",
+        "dates": "1 March 2026",
+        "venue": "Game Jam",
+        "city": "Tiburon, California",
+        "role": "Solo Organizer",
+        "detail": "The first event I ever ran, completely solo, at the Belvedere-Tiburon Library! Every single person who showed up shipped something (a 100% ship rate!!), and afterwards I designed open-source PCB badges for the winning team!!",
+        "stats": [
+          {
+            "v": "24",
+            "k": "attendees"
+          },
+          {
+            "v": "65",
+            "k": "NPS"
+          },
+          {
+            "v": "100%",
+            "k": "ship rate"
+          }
+        ],
+        "href": "https://campfire.hackclub.com/marin-county",
+        "logo": "/img/cf-favicon.png"
+      },
+      {
+        "brand": "outpost",
+        "name": "Outpost",
+        "dates": "14–20 July 2026",
+        "venue": "Hardware Hackathon",
+        "city": "SF, California",
+        "role": "Staff",
+        "detail": "Five times the size of Campfire! A four-day hardware hackathon, then a two-day booth at Open Sauce, the biggest maker faire in the world. Fun fact: after staffing here last-minute, I was also able to exhibit Glockwork Orange!",
+        "stats": [
+          {
+            "v": "120",
+            "k": "attendees"
+          },
+          {
+            "v": "2",
+            "k": "days at Open Sauce"
+          }
+        ],
+        "href": "https://outpost.hackclub.com",
+        "logo": "/img/op-outpost.png"
+      },
+      {
+        "brand": "haven",
+        "name": "Haven Vienna",
+        "dates": "14–15 November 2026",
+        "venue": "Game Jam",
+        "city": "Vienna, Austria",
+        "role": "Lead Organizer",
+        "detail": "A game jam in Vienna, run as part of Haven, a global weekend of over 200 teen-run events all across the world. As Lead Organizer, I did everything from secure $6000 in sponsorships to help mop up spilled juice...",
+        "stats": [
+          {
+            "v": "35",
+            "k": "attendees"
+          },
+          {
+            "v": "85",
+            "k": "NPS"
+          },
+          {
+            "v": "100%",
+            "k": "ship rate"
+          }
+        ],
+        "href": "https://haven.hackclub.com/vienna",
+        "logo": "/img/haven-logo.webp"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "say hi!",
+    "copyLabel": "copy",
+    "copiedLabel": "copied!",
+    "slackLabel": "DM me on the Hack Club Slack!",
+    "availability": "",
+    "handleNote": "hey! that's me!",
+    "githubLabel": "gh/newtontriumphant"
+  },
+  "footer": {
+    "backToTop": "back to top",
+    "signoff": "fun fact: this website is designed entirely with svelte and is even open-source!!",
+    "link": {
+      "text": "open-source",
+      "href": "https://github.com/newtontriumphant/skobeloff/"
+    }
+  },
+  "video": {
+    "playLabel": "play",
+    "fromLabel": "from"
+  },
+  "projectKinds": {
+    "hardware": "hardware",
+    "web": "web app",
+    "cli": "terminal",
+    "app": "mac app"
+  },
+  "specKeys": {
+    "status": "status",
+    "role": "role",
+    "scale": "scale",
+    "runs on": "mcu",
+    "shipped": "shipped"
+  },
+  "projects": [
+    {
+      "slug": "glockwork-orange",
+      "name": "Glockwork Orange",
+      "tagline": "a fully self-playing chromatic glockenspiel with thirty solenoids!",
+      "year": "2026",
+      "kind": "hardware",
+      "repo": "https://github.com/newtontriumphant/glockwork-orange",
+      "program": "Hack Club Outpost",
+      "award": "Open Sauce 2026",
+      "hero": "/img/gwo-irl.jpg",
+      "flagship": true,
+      "body": [
+        "Thirty solenoids sit under a 25-key chromatic glock (the instrument, NOT the firearm). Give the desktop app ANY MIDI file, and it re-voices the score into two playable voices and instructs the driver boards how to play that song over serial!",
+        "I was able to exhibit it at Open Sauce 2026, and it even made it into William Osman's recap video!!",
+        "Power comes from a 15V Mean Well supply and goes into ten 3c driver boards I designed myself, chained together with screw terminals!! Everything's screwed onto a 60x60cm plywood panel with a crap-ton of M2 screws!"
+      ],
+      "specs": {
+        "status": "built",
+        "role": "solo",
+        "scale": "let's call it large",
+        "runs on": "Arduino Mega 2560",
+        "shipped": "June 2026"
+      },
+      "embed": {
+        "id": "5Y21THNFZWg",
+        "start": 985,
+        "end": 1042,
+        "title": "Observe: Glockwork Orange in William Osman's Open Sauce 2026 recap!"
+      }
+    },
+    {
+      "slug": "fiddlestein",
+      "name": "FiddleStein",
+      "tagline": "the first robot to both finger AND bow a violin",
+      "year": "2025",
+      "kind": "hardware",
+      "repo": "https://github.com/newtontriumphant/Hackclub_Prototype_Fiddlestein",
+      "video": "https://drive.google.com/file/d/1NFpx0KfdvVGra_fxgwtTVWHd7cBESF5j/view",
+      "program": "Hack Club x AMD Prototype 2025",
+      "award": "Honorable Mention",
+      "hero": "/img/fiddlestein-irl.jpg",
+      "flagship": true,
+      "body": [
+        "Plenty of machines can bow a string, and some can even press one down. FiddleStein does both at once and even plays something recognizable: four servos finger the fingerboard while an SO-101 robot arm bows. (It sounded mildly bad, to be polite, but it played!)",
+        "I built it in around 48 hours at Hack Club x AMD Prototype 2025 in San Jose as part of the Barbershop Trio (me, Max G. and Sidd N.), and it ended up winning Honorable Mention!",
+        "Bowing doesn't really work if you just turn it into a script, so we trained a clanker on it instead: 200+ teleoperated episodes, 10,000 steps on AMD GPUs, and then local inference did the rest! Both the dataset and the model are public on Hugging Face!"
+      ],
+      "specs": {
+        "status": "built",
+        "role": "team of three",
+        "scale": "at least it works!",
+        "runs on": "Feather RP2040",
+        "shipped": "December 2025"
+      }
+    },
+    {
+      "slug": "kanon",
+      "name": "kanōn",
+      "tagline": "the first open-source polyphonic tuner!",
+      "year": "2026",
+      "kind": "web",
+      "repo": "https://github.com/newtontriumphant/kanon",
+      "program": "Hack Club: The Game",
+      "hero": "/img/kanon-app.png",
+      "stack": [
+        "Svelte",
+        "Web Audio API"
+      ]
+    },
+    {
+      "slug": "moonboard",
+      "name": "moonboard",
+      "tagline": "a custom discrete RP2040 devboard",
+      "year": "2025",
+      "kind": "hardware",
+      "repo": "https://github.com/newtontriumphant/moonboard",
+      "program": "Hack Club Blueprint",
+      "hero": "/img/mb-routing.png",
+      "stack": [
+        "KiCad"
+      ]
+    },
+    {
+      "slug": "kopfkino",
+      "name": "kopfkino",
+      "tagline": "turns your AirPods into a head tracker!",
+      "year": "2026",
+      "kind": "app",
+      "repo": "https://github.com/newtontriumphant/kopfkino",
+      "hero": "/img/kopfkino-app.png",
+      "stack": [
+        "Swift",
+        "JavaScript"
+      ]
+    },
+    {
+      "slug": "ezserial",
+      "name": "ezserial",
+      "tagline": "a serial monitor with auto-identification!",
+      "year": "2026",
+      "kind": "cli",
+      "repo": "https://github.com/newtontriumphant/ezserial",
+      "hero": "/img/cli-ezs.png",
+      "stack": [
+        "Python",
+        "pyserial"
+      ]
+    },
+    {
+      "slug": "sfm",
+      "name": "sfm",
+      "tagline": "ffmpeg and pandoc, made simple",
+      "year": "2026",
+      "kind": "cli",
+      "repo": "https://github.com/newtontriumphant/sfm",
+      "hero": "/img/cli-sfm.png",
+      "stack": [
+        "Python",
+        "ffmpeg",
+        "pandoc"
+      ]
+    },
+    {
+      "slug": "syt",
+      "name": "syt",
+      "tagline": "yt-dlp w/o the Descriptive Lines of Pain",
+      "year": "2026",
+      "kind": "cli",
+      "repo": "https://github.com/newtontriumphant/syt",
+      "hero": "/img/cli-syt.png",
+      "stack": [
+        "Python",
+        "ffmpeg",
+        "yt-dlp"
+      ]
+    }
+  ]
+}

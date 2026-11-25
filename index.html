@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <title>%CONTENT_TITLE%</title>
+    <meta name="description" content="%CONTENT_DESCRIPTION%" />
+    <meta name="author" content="%CONTENT_AUTHOR%" />
+    <meta name="theme-color" content="#007474" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="%CONTENT_OG_TITLE%" />
+    <meta property="og:description" content="%CONTENT_OG_DESCRIPTION%" />
+    <meta property="og:image" content="%CONTENT_OG_IMAGE%" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" /></noscript>
+    <link rel="preload" as="image" href="%HERO_PHOTO%" media="(min-width: 1024px)" fetchpriority="high" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>
+      <p style="font-family: sans-serif; padding: 2rem; color: #000; background: #fff">
+        %CONTENT_NOSCRIPT%
+        <a style="color: #000" href="%CONTENT_NOSCRIPT_LINK_HREF%">%CONTENT_NOSCRIPT_LINK_TEXT%</a>.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
