@@ -25,7 +25,7 @@
     <button type="button" class="poster" onclick={() => (playing = true)} aria-label="{copy.video.playLabel}: {title}, {copy.video.fromLabel} {at}">
       <img src={poster} alt="" loading="lazy" decoding="async" />
       <span class="play" aria-hidden="true">
-        <svg width="30" height="30" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" /></svg>
+        <svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linejoin="round" /></svg>
       </span>
       <span class="label">{title} <span class="at">{copy.video.fromLabel} {at}</span></span>
     </button>
@@ -58,18 +58,19 @@
     z-index: 1;
     display: grid;
     place-items: center;
-    width: 5rem;
-    height: 5rem;
+    width: 5.5rem;
+    height: 5.5rem;
     translate: -50% -50%;
-    padding-left: 0.3rem;
-    border: var(--line) solid var(--ink);
+    border: var(--line) solid var(--paper);
     border-radius: 50%;
-    background: var(--paper);
-    color: var(--ink);
+    background: var(--ink);
+    color: var(--paper);
+    box-shadow: 0 0 0 var(--line) var(--ink), 0 0.75rem 2rem rgb(0 0 0 / 0.4);
     transition: scale 0.2s var(--ease);
   }
+  .play svg { width: 50%; height: 50%; }
   .poster:hover .play,
-  .poster:focus-visible .play { border-style: dashed; scale: 1.06; }
+  .poster:focus-visible .play { border-style: dashed; scale: 1.08; }
 
   .label {
     position: absolute;
@@ -85,7 +86,7 @@
   .at { font-weight: 400; opacity: 0.8; }
 
   @media (max-width: 639px) {
-    .play { top: 42%; width: 3.5rem; height: 3.5rem; }
+    .play { top: 42%; width: 4rem; height: 4rem; border-width: 3px; box-shadow: 0 0 0 3px var(--ink), 0 0.5rem 1.25rem rgb(0 0 0 / 0.4); }
     .poster::after { background: linear-gradient(to top, rgb(0 0 0 / 0.85), rgb(0 0 0 / 0.35) 55%, transparent 80%); }
     .label { left: 0.85rem; right: 0.85rem; bottom: 0.65rem; font-size: 0.85rem; line-height: 1.3; }
   }

@@ -1,8 +1,8 @@
 {
   "site": {
-    "title": "Udo Funke ;w;",
+    "title": "udo funke",
     "description": "Self-playing glockenspiel?! AirPods jailbreaks?! A devboard?! Chances are, I've built it :3",
-    "ogTitle": "Udo Funke ;w;",
+    "ogTitle": "udo funke ;w;",
     "ogDescription": "Self-playing glockenspiel?! AirPods jailbreaks?! A devboard?! Chances are, I've built it :3",
     "noscript": "hiya! this site needs js, so either install a modern browser or go away goog. otherwise, see",
     "author": "udo funke",
@@ -74,7 +74,7 @@
   },
   "work": {
     "heading": "two robots that play instruments (yes, i had to make two!)",
-    "moreHeading": "and some other random stuff i built",
+    "moreHeading": "and some other cool things i've built",
     "sourceLabel": "source",
     "videoLabel": "video"
   },
